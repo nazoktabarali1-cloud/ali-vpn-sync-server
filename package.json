@@ -1,0 +1,13 @@
+{
+  "name": "ali-vpn-sync-server",
+  "version": "1.0.0",
+  "description": "Cloud sync server for Ali VPN (Render + Neon PostgreSQL)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "pg": "^8.13.0"
+  }
+}
